@@ -1,3 +1,20 @@
+# EdgeZ Catalog — archived compatibility source
+
+The maintained public directory has moved to
+[EdgeZ-releases/catalog](https://github.com/aHDpeee/EdgeZ-releases/tree/main/catalog).
+
+Use the [current plugin index](https://github.com/aHDpeee/EdgeZ-releases/blob/main/catalog/index.json),
+[recommendations](https://github.com/aHDpeee/EdgeZ-releases/blob/main/catalog/recommendations.json)
+and [plugin proposals](https://github.com/aHDpeee/EdgeZ-releases/issues) in that repository.
+
+This repository's existing JSON indexes and release assets are frozen and
+retained for older EdgeZ clients. They are not updated. Update EdgeZ to use
+the current directory. Existing installations do not automatically transfer
+publisher/update-source settings or permissions. No new packages or reports
+are accepted here.
+
+---
+
 # EdgeZ Catalog
 
 A unified public metadata directory for EdgeZ. Plugins remain in their publishers' own public GitHub repositories. This repository contains metadata only, not the EdgeZ engine or plugin binaries.
