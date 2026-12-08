@@ -2,11 +2,13 @@
 
 A curated discovery directory for EdgeZ. Plugins remain in their publishers' own public GitHub repositories. This repository contains metadata only, not the EdgeZ engine or plugin binaries.
 
+Engine downloads: [EdgeZ releases](https://github.com/aHDpeee/EdgeZ-releases).
+
 ## Browse
 
 In a compatible EdgeZ build: Plugins → Add plugins → Browse plugins → Load community directory.
 
-The directory starts empty. Listings are manually reviewed, not signed guarantees of safe code. Every download still requires exact package and permission review in EdgeZ. Installing a package never follows automatically from listing it here.
+The directory includes thirteen owner-published EdgeZ preview packages. Listings are not signed guarantees of safe code or physical-device certification. Every download still requires exact package and permission review in EdgeZ. Installing a package never follows automatically from listing it here.
 
 ## Submit a plugin
 
